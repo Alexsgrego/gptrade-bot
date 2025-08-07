@@ -1,0 +1,42 @@
+{
+    "SOLUSDT": {
+        "preco_compra": 170.54,
+        "quantidade": 0.065
+    },
+    "ENAUSDT": {
+        "preco_compra": 0.6204,
+        "quantidade": 17.73
+    },
+    "PENGUUSDT": {
+        "preco_compra": 0.036388,
+        "quantidade": 302.0
+    },
+    "BCHUSDT": {
+        "preco_compra": 576.1,
+        "quantidade": 0.019
+    },
+    "PROVEUSDT": {
+        "preco_compra": 1.016,
+        "quantidade": 10.8
+    },
+    "OMNIUSDT": {
+        "preco_compra": 4.78,
+        "quantidade": 2.31
+    },
+    "TOWNSUSDT": {
+        "preco_compra": 0.031,
+        "quantidade": 355.0
+    },
+    "CRVUSDT": {
+        "preco_compra": 0.9194,
+        "quantidade": 12.0
+    },
+    "WIFUSDT": {
+        "preco_compra": 0.922,
+        "quantidade": 11.94
+    },
+    "XLMUSDT": {
+        "preco_compra": 0.4112,
+        "quantidade": 27.0
+    }
+}
